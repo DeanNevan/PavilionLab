@@ -1,0 +1,11 @@
+* text=auto
+*.unity text=auto eol=lf whitespace=-blank-at-eol
+*.prefab text=auto eol=lf whitespace=-blank-at-eol
+*.asset text=auto eol=lf whitespace=-blank-at-eol
+*.mat text=auto eol=lf whitespace=-blank-at-eol
+*.meta text=auto eol=lf whitespace=-blank-at-eol
+*.cs text eol=lf
+*.shader text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
